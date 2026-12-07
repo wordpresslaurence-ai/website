@@ -7,5 +7,5 @@ Le bouton « Afficher les blocs Kadence » (en bas à droite) indique, pour chaq
 le Row Layout et les blocs Kadence à utiliser.
 
 Charte : voir `PALETTE.md` (palette « arc-en-ciel et lune »).
-Polices : Newsreader (titres), Manrope (texte).
+Polices : Italiana en capitales (titres H1/H2), Manrope (texte).
 Les illustrations sont provisoires et seront remplacées par les vraies photos.
