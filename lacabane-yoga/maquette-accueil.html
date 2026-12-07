@@ -11,7 +11,7 @@
 <style>
 /* VOICE  calme, sensible, concret : un lieu vivant entre les arbres
    IDEA   le carnet de dessins du studio, sous une lumière arc-en-ciel pastel
-   PICTURE dessin du studio en fond d’accueil, voilé d’un dégradé pastel ; scène mer provisoire pour la retraite
+   PICTURE dessin du studio en fond d’accueil, voilé d’un dégradé pastel ; photo du golfe du Morbihan pour la retraite
    COLOUR lune #FBF6EF, lavande #ECE8F4, pêche #F8E9E0, indigo #3E4778, rose profond #9A5064, nuit #262A3F
           + pastels décoratifs : pervenche #8A9AC0, lavande #A497BE, rose #D9A0A3, pêche #E5AE96, or #D8BE96, aqua #8FBDBE
    TYPE   Italiana en capitales (H1, H2) + Manrope (texte, H3, navigation)
@@ -102,7 +102,7 @@ nav a:hover{color:var(--terre)}
 .retraite{background:var(--foret-fond);color:#F4F1F8;padding:0}
 .ret{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);max-width:none}
 .ret-scene{min-height:460px;position:relative}
-.ret-scene svg{position:absolute;inset:0;width:100%;height:100%}
+.ret-scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
 .ret-txt{padding:clamp(40px,6vw,88px) max(5vw,16px)}
 .ret-txt .kicker{color:#F2C2C0}
 .ret-txt p{color:#DCDDEB}
@@ -174,7 +174,7 @@ footer .logo{color:#FBF6EF}
 </head>
 <body>
 
-<p class="note">Maquette de la page d’accueil, palette « arc-en-ciel et lune ». Illustrations restantes (Lucil, retraite) à remplacer ; textes proposés, à valider avec Lucil.</p>
+<p class="note">Maquette de la page d’accueil, palette « arc-en-ciel et lune ». Portrait de Lucil à fournir ; textes proposés, à valider avec Lucil.</p>
 
 <header data-kb="Kadence Header Builder · logo, menu principal, bouton Réserver (Momoyoga)">
   <div class="hd">
@@ -284,27 +284,10 @@ footer .logo{color:#FBF6EF}
 </section>
 
 <!-- 5. RETRAITE -->
-<section class="band retraite" id="retraites" data-kb="Row Layout 2 colonnes pleine largeur, sans marges · fond vert forêt · Image (mer, Bretagne) | Advanced Heading + Paragraphe + Advanced Form (prénom, e-mail, retraite, message)">
+<section class="band retraite" id="retraites" data-kb="Row Layout 2 colonnes pleine largeur, sans marges · fond vert forêt · Image (golfe du Morbihan) | Advanced Heading + Paragraphe + Advanced Form (prénom, e-mail, retraite, message)">
   <div class="ret">
     <div class="ret-scene">
-      <svg viewBox="0 0 720 560" preserveAspectRatio="xMidYMid slice" aria-label="Illustration provisoire : une longère face à la mer en Bretagne">
-        <defs><linearGradient id="s2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3D9C6"/><stop offset="1" stop-color="#F7EDE0"/></linearGradient><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA9AE"/><stop offset="1" stop-color="#3F6E73"/></linearGradient></defs>
-        <rect width="720" height="560" fill="url(#s2)"/>
-        <circle cx="520" cy="190" r="54" fill="#F6C9A9"/>
-        <path d="M0 270 C120 255 220 262 320 266 L720 258 V300 H0Z" fill="#9DB3A8"/>
-        <rect y="280" width="720" height="140" fill="url(#sea)"/>
-        <g id="waves" stroke="#D7E6E3" stroke-width="3" stroke-linecap="round" opacity=".7"></g>
-        <path d="M0 400 C160 380 300 392 440 404 S640 420 720 410 V560 H0Z" fill="#B5B9CF"/>
-        <path d="M0 450 C200 430 400 470 720 450 V560 H0Z" fill="#8E92B5"/>
-        <g transform="translate(110 318)">
-          <ellipse cx="130" cy="98" rx="170" ry="12" fill="#7A7EA6" opacity=".6"/>
-          <rect x="0" y="36" width="260" height="60" fill="#E9E2D3"/>
-          <rect x="0" y="36" width="260" height="10" fill="#D4CAB6"/>
-          <path d="M-10 40 L40 -6 H220 L270 40Z" fill="#3E4A52"/>
-          <rect x="44" y="-22" width="16" height="30" fill="#B8AE9A"/><rect x="200" y="-22" width="16" height="30" fill="#B8AE9A"/>
-          <rect x="30" y="56" width="26" height="26" fill="#2F5A60"/><rect x="200" y="56" width="26" height="26" fill="#2F5A60"/><rect x="116" y="52" width="28" height="44" fill="#9A5064"/>
-        </g>
-      </svg>
+      <img src="images/bretagne-golfe.jpg" alt="Le golfe du Morbihan à Locmariaquer : barques sur l’eau calme et maison au toit orange sur la rive">
     </div>
     <div class="ret-txt">
       <p class="kicker">Retraite signature</p>
@@ -407,10 +390,10 @@ footer .logo{color:#FBF6EF}
       g.appendChild(u);
     }
   };
-  const wv=document.getElementById('waves');
+  const wv=document.getElementById('waves');if(wv){
   let w='';
   for(let i=0;i<24;i++){const x=rnd()*700,y=295+rnd()*110,l=20+rnd()*40;w+=`M${x.toFixed(0)} ${y.toFixed(0)}h${l.toFixed(0)}`}
-  const q=document.createElementNS(ns,'path');q.setAttribute('d',w);wv.appendChild(q);
+  const q=document.createElementNS(ns,'path');q.setAttribute('d',w);wv.appendChild(q);}
 
   const btn=document.getElementById('kbt');
   btn.addEventListener('click',()=>{
