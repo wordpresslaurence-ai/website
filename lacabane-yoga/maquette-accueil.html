@@ -117,8 +117,9 @@ textarea{min-height:88px;resize:vertical}
 .ok{grid-column:1/-1;font-weight:600;color:#F2C2C0;min-height:1.6em;margin:0}
 
 /* Venue */
-.venue{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px;margin:28px 0}
+.venue{display:block}
+.info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin:28px 0}
+@media(max-width:820px){.info{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .info dt{font-weight:700;font-size:15px;color:var(--foret)}
 .info dd{margin:2px 0 0;font-size:15px;color:var(--muted)}
 .map{background:var(--sauge);border-radius:4px;padding:16px}
@@ -323,7 +324,7 @@ footer .logo{color:#FBF6EF}
 </section>
 
 <!-- 6. PRÉPARER SA VENUE -->
-<section class="band" id="venir" data-kb="Row Layout 2 colonnes · Advanced Heading + Icon List (ou grille Info Box sans image) + Advanced Button (itinéraire) | Image (photo du chemin parking → studio)">
+<section class="band" id="venir" data-kb="Row Layout 1 colonne · Advanced Heading + Row 3 colonnes d’Info Box sans image (6 infos) + Advanced Button ×2">
   <div class="wrap venue">
     <div>
       <p class="kicker">Préparer sa venue</p>
@@ -341,25 +342,6 @@ footer .logo{color:#FBF6EF}
         <a class="btn btn-s" href="#">Poser une question</a>
       </div>
     </div>
-    <figure class="map" style="margin:0">
-      <svg viewBox="0 0 520 440" role="img" aria-label="Schéma d’accès : depuis le parking, longer le terrain de tennis, le studio est sur la droite">
-        <rect width="520" height="440" rx="4" fill="#ECE8F4"/>
-        <g fill="#B9B3D6"><circle cx="40" cy="40" r="34"/><circle cx="480" cy="60" r="40"/><circle cx="490" cy="300" r="30"/><circle cx="30" cy="250" r="28"/></g>
-        <rect x="70" y="330" width="230" height="80" rx="4" fill="#C9C6BC"/>
-        <g stroke="#FBF6EF" stroke-width="3"><path d="M110 340v60M150 340v60M190 340v60M230 340v60M270 340v60"/></g>
-        <text x="185" y="428" text-anchor="middle">Parking gratuit</text>
-        <rect x="320" y="330" width="120" height="80" rx="4" fill="#E9E2D3" stroke="#8A7F6E" stroke-width="2"/>
-        <text x="380" y="375" text-anchor="middle">Club house</text>
-        <rect x="120" y="80" width="200" height="200" fill="#C98D6E"/>
-        <path d="M120 180h200M220 80v200" stroke="#FBF6EF" stroke-width="3"/>
-        <rect x="120" y="80" width="200" height="200" fill="none" stroke="#FBF6EF" stroke-width="4"/>
-        <text x="220" y="70" text-anchor="middle">Terrain de tennis</text>
-        <path d="M290 330 C330 300 345 260 350 200 L355 160" fill="none" stroke="#9A5064" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
-        <g transform="translate(340 92)"><path d="M0 34 L40 0 L80 34Z" fill="#3B3A33"/><rect x="8" y="34" width="64" height="40" fill="#8A5D43"/><rect x="30" y="48" width="20" height="26" fill="#F3D4A2"/></g>
-        <text x="380" y="190" text-anchor="middle" font-weight="700" style="fill:#3E4778">Lacabane</text>
-      </svg>
-      <p>Schéma indicatif, à remplacer par une photo du chemin depuis le parking.</p>
-    </figure>
   </div>
 </section>
 
