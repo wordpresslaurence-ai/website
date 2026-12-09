@@ -34,4 +34,14 @@ Utilisé : section « Le lieu » (chapô) et pied de page.
 
 > Chaque lundi, chaque mercredi, la porte s'ouvre sur un espace hors du temps. Un souffle, un mouvement, une exploration douce et créative à la rencontre de ton soi sacré. Viens déposer le monde, viens te retrouver.
 
-Utilisé : appel final avant le pied de page (titre « Viens déposer le monde, viens te retrouver. »). Texte au tutoiement : à harmoniser avec le reste du site (vouvoiement).
+Utilisé : appel final avant le pied de page (titre « Viens déposer le monde, viens te retrouver. »). Le site reste au vouvoiement : texte adapté (« Venez déposer le monde, venez vous retrouver », « votre soi sacré »).
+
+### Infos pratiques (communiquées le 9 décembre 2026)
+
+- Adresse : 60 rue du Roseau, 1180 Uccle, Bruxelles
+- Contact : reservation.lacabane.yoga@gmail.com · +32 471 88 61 28
+- Forfaits : vente directe auprès de Lucil via lacabane.yoga@gmail.com
+- Heures d'ouverture : selon le planning des cours disponible en ligne ; le consulter avant de venir
+- Équipements : tapis de yoga disponibles sur place
+- Accès et parking : studio sur la droite, le long du terrain de tennis, parking et club house dans le dos ; parking gratuit
+- Vestiaires : au club house
