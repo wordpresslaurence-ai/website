@@ -94,6 +94,23 @@ nav a:hover{color:var(--terre)}
 .way a{font-weight:600;color:var(--foret);text-underline-offset:4px}
 .cond{font-size:13px;color:var(--muted);margin-top:8px}
 
+/* Semaine */
+.week{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:clamp(24px,3vw,40px);display:flex;flex-direction:column}
+.day .when{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 16px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:18px}
+.day .dname{font-family:Italiana,Georgia,serif;font-size:clamp(38px,4vw,52px);line-height:1;text-transform:uppercase}
+.day .hour{font-weight:700;color:var(--terre);white-space:nowrap}
+.day h3{margin:0 0 2px}
+.day .sub{color:var(--muted);margin:0 0 14px;font-size:15px}
+.day ul{margin:4px 0 16px;padding-left:1.1em;color:var(--muted)}
+.day li{margin:3px 0}
+.day-img{width:100%;aspect-ratio:5/2;object-fit:cover;border-radius:3px;margin:8px 0 20px}
+.day .tag{margin:auto 0 0;font-style:italic;color:var(--foret)}
+.quote{font-size:19px;line-height:1.5;border-left:2px solid var(--terre);padding-left:18px;margin:0 0 18px}
+.where{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:8px 0 20px}
+.where li{background:var(--sauge);border-radius:99px;padding:6px 14px;font-size:14px}
+@media(max-width:820px){.week{grid-template-columns:1fr}}
+
 /* Tarifs */
 .prices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 .price{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px 20px;display:flex;flex-direction:column}
@@ -206,7 +223,7 @@ footer .logo{color:#FBF6EF}
     <a class="logo" href="#">Lacabane<span>.</span>Yoga</a>
     <nav aria-label="Menu principal">
       <a href="#lieu">Le studio &amp; Lucil</a>
-      <a href="#tarifs">Cours &amp; tarifs</a>
+      <a href="#cours">Cours &amp; tarifs</a>
       <a href="#retraites">Retraites &amp; ateliers</a>
       <a href="#venir">Contact &amp; accès</a>
     </nav>
@@ -256,14 +273,14 @@ footer .logo{color:#FBF6EF}
   <div class="wrap">
     <div class="head-row">
       <h2>Trois façons de découvrir Lacabane</h2>
-      <p>Les intitulés détaillés des cours seront ajoutés avec le planning actuel.</p>
+      <p>Des cours chaque semaine, des ateliers ponctuels et des retraites.</p>
     </div>
     <div class="trio">
       <article class="way">
         <img src="images/seance-dessin.jpg" alt="Dessin au crayon d’un cours en petit groupe au studio">
         <h3>Les cours</h3>
-        <p>Explorer le yoga en petit groupe : souffle, flow, musique et mouvement intuitif.</p>
-        <a href="#tarifs">Voir les pratiques et tarifs</a>
+        <p>Popcorn Yoga le lundi, Flow créatif le mercredi : du souffle, de la musique et un mouvement libre, en petit groupe.</p>
+        <a href="#cours">Voir les cours de la semaine</a>
         <p class="cond">À partir de 15,50 € le cours avec un forfait.</p>
       </article>
       <article class="way">
@@ -281,6 +298,41 @@ footer .logo{color:#FBF6EF}
         <p class="cond">Prochaine édition à annoncer.</p>
       </article>
     </div>
+  </div>
+</section>
+
+<!-- 3a. COURS DE LA SEMAINE -->
+<section class="band" id="cours" data-kb="Row Layout 2 colonnes · une Section par cours (bordure fine) : Advanced Heading (jour) + texte (horaire) + Advanced Heading H3 + Paragraphe + Icon List + Paragraphe en italique">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>Les cours de la semaine</h2>
+      <p>Deux rendez-vous en petit groupe, à réserver sur le planning en ligne.</p>
+    </div>
+    <div class="week">
+      <article class="day">
+        <div class="when"><span class="dname">Lundi</span><span class="hour tbc">Horaire à confirmer</span></div>
+        <h3>Popcorn Yoga</h3>
+        <p class="sub">Vinyasa revisité, avec Lucil</p>
+        <p>Un flow libre et vivant, inspiré du vinyasa. Un yoga inclusif où chacun peut explorer son mouvement naturel : la musique guide le rythme, le souffle accompagne chaque geste et le corps trouve sa propre danse.</p>
+        <p>Une invitation à :</p>
+        <ul>
+          <li>éveiller votre yogi·ni intérieur·e</li>
+          <li>écouter et découvrir votre Soi profond</li>
+          <li>ressentir profondément votre corps</li>
+          <li>explorer les dimensions physiques, émotionnelles et énergétiques du yoga</li>
+        </ul>
+        <p class="tag">Un interlude où l’amour devient espace et mouvement.</p>
+      </article>
+      <article class="day">
+        <div class="when"><span class="dname">Mercredi</span><span class="hour">9 h – 10 h</span></div>
+        <h3>Flow créatif</h3>
+        <p class="sub">Chaque mercredi matin</p>
+        <p>Un espace pour écrire, bouger, créer et laisser le flow faire le reste.</p>
+        <img class="day-img" src="images/studio-dessin-large.jpg" alt="Dessin au crayon du studio prêt pour la séance : tapis, briques et bolsters">
+        <p class="tag">Ici, il ne s’agit pas d’être parfait, mais d’être authentique.</p>
+      </article>
+    </div>
+    <div class="actions"><a class="btn btn-p" href="https://www.momoyoga.com/lacabaneyoga/page">Réserver un cours</a><a class="btn btn-s" href="#tarifs">Voir les tarifs</a></div>
   </div>
 </section>
 
@@ -344,14 +396,16 @@ footer .logo{color:#FBF6EF}
     <div>
       <p class="kicker">Rencontrer Lucil</p>
       <h2>Le mouvement comme fil conducteur.</h2>
-      <p>Du design à la transmission du yoga, Lucil explore les liens entre créativité, souffle et mouvement. Son approche du Popcorn Yoga, inspirée du vinyasa, invite chacun à découvrir une expression personnelle de la pratique.</p>
+      <p class="quote">Chaque posture est une escale.<br>Chaque respiration, un paysage.</p>
+      <p>« Depuis l’enfance, le mouvement m’habite, à travers la danse, l’art et la création. Diplômée en design industriel et après dix années dans le stylisme, j’ai découvert que le mouvement le plus authentique naît de l’intérieur : du Soi. Le yoga a transformé ma vie. Aujourd’hui, je transmets cette pratique comme on partage un voyage. »</p>
       <ul class="path">
-        <li><b>Design industriel</b>Diplôme</li>
+        <li><b>Design industriel</b>Diplômée</li>
         <li><b>Stylisme</b>Dix années</li>
-        <li><b>Hatha &amp; Vinyasa</b>Formation à Paris</li>
+        <li><b>Hatha &amp; Vinyasa</b>Organical Alchemy School, Paris</li>
       </ul>
-      <p class="cond">Parcours à valider avec Lucil avant publication.</p>
-      <div class="actions"><a class="btn btn-p" href="#">Rencontrer Lucil</a></div>
+      <p style="margin:18px 0 0;font-weight:600">Où Lucil enseigne le Popcorn Yoga</p>
+      <ul class="where"><li>Au studio Lacabane.Yoga</li><li>Dans des lieux insolites</li><li>En pleine nature</li><li>En séances privées, individuelles ou en groupe</li></ul>
+      <div class="actions"><a class="btn btn-p" href="#">Lire le parcours de Lucil</a></div>
     </div>
   </div>
 </section>
@@ -415,7 +469,7 @@ footer .logo{color:#FBF6EF}
       <details><summary>Dois-je apporter mon tapis ?</summary><p>Non, des tapis sont disponibles sur place. Vous pouvez aussi venir avec le vôtre.</p></details>
       <details><summary>Où se garer ?</summary><p>Le parking est gratuit. Avec le parking et le club house dans le dos, le studio se trouve sur la droite, le long du terrain de tennis.</p></details>
       <details><summary>Comment réserver et annuler ?</summary><p>Le cours à l’unité (20 €) se réserve et se paie en ligne sur Momoyoga. Les forfaits (découverte, 5, 10 ou 20 cours) s’achètent directement auprès de Lucil, en écrivant à lacabane.yoga@gmail.com. <span class="tbc">Règles d’annulation à reprendre une fois validées.</span></p></details>
-      <details><summary>Proposez-vous des cours privés ?</summary><p><span class="tbc">Modalités actuelles à confirmer.</span></p></details>
+      <details><summary>Proposez-vous des cours privés ?</summary><p>Oui, Lucil propose des séances privées de Popcorn Yoga, individuelles ou en groupe, au studio, en pleine nature ou dans des lieux insolites. Écrivez à reservation.lacabane.yoga@gmail.com pour en parler. <span class="tbc">Tarifs à confirmer.</span></p></details>
     </div>
   </div>
 </section>
