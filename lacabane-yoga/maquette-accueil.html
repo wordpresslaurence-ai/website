@@ -73,6 +73,8 @@ nav a:hover{color:var(--terre)}
 /* Lieu */
 .lieu{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
 .duo{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:end}
+.duo.solo{grid-template-columns:minmax(0,1fr)}
+.solo .ph.tall{aspect-ratio:5/4}
 .ph{position:relative;border-radius:4px;overflow:hidden;background:var(--sauge)}
 .ph img{width:100%;height:100%;object-fit:cover}
 .ph figcaption{position:absolute;left:10px;bottom:10px;background:var(--ivoire);font-size:13px;padding:4px 10px;border-radius:99px}
@@ -94,10 +96,11 @@ nav a:hover{color:var(--terre)}
 /* Lucil */
 .lucil{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
 .portrait{aspect-ratio:4/5;border-radius:240px 240px 4px 4px;background:var(--sauge);display:grid;place-items:end center;overflow:hidden;position:relative}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:40% 40%}
 .portrait span{position:absolute;bottom:16px;background:var(--ivoire);font-size:13px;padding:4px 12px;border-radius:99px}
 .path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0 8px;padding:0;list-style:none}
 .path li{border-top:1.5px solid var(--terre);padding-top:10px;font-size:15px}
-.path b{display:block;font-family:Italiana,Georgia,serif;font-weight:500;font-size:20px}
+.path b{display:block;font:600 16px/1.3 Manrope,system-ui,sans-serif;color:var(--ink)}
 
 /* Retraite */
 .retraite{background:var(--foret-fond);color:#F4F1F8;padding:0}
@@ -175,7 +178,7 @@ footer .logo{color:#FBF6EF}
 </head>
 <body>
 
-<p class="note">Maquette de la page d’accueil, palette « arc-en-ciel et lune ». Portrait de Lucil à fournir ; textes proposés, à valider avec Lucil.</p>
+<p class="note">Maquette de la page d’accueil, palette « arc-en-ciel et lune » ; textes proposés, à valider avec Lucil.</p>
 
 <header data-kb="Kadence Header Builder · logo, menu principal, bouton Réserver (Momoyoga)">
   <div class="hd">
@@ -209,7 +212,7 @@ footer .logo{color:#FBF6EF}
 </section>
 
 <!-- 2. LE LIEU -->
-<section class="band" id="lieu" data-kb="Row Layout 2 colonnes (45/55) · Advanced Heading + Paragraphe + Advanced Button | Row Layout imbriqué 2 colonnes · Image ×2">
+<section class="band" id="lieu" data-kb="Row Layout 2 colonnes (45/55) · Advanced Heading + Paragraphe + Advanced Button | Image (dessin de séance)">
   <div class="wrap lieu">
     <div>
       <p class="kicker">Le lieu</p>
@@ -218,12 +221,9 @@ footer .logo{color:#FBF6EF}
       <p>Une pratique en petit groupe, portée par la musique et la nature qui entoure le studio.</p>
       <div class="actions"><a class="btn btn-s" href="#lucil">Le studio &amp; Lucil</a></div>
     </div>
-    <div class="duo">
+    <div class="duo solo">
       <figure class="ph tall" style="margin:0">
         <img src="images/seance-dessin.jpg" alt="Dessin au crayon d’une séance en petit groupe dans le studio">
-      </figure>
-      <figure class="ph wide" style="margin:0">
-        <img src="images/pratique-fenetre.jpg" alt="Pratique au sol devant les fenêtres ouvertes sur la forêt">
       </figure>
     </div>
   </div>
@@ -263,11 +263,10 @@ footer .logo{color:#FBF6EF}
 </section>
 
 <!-- 4. LUCIL -->
-<section class="band" id="lucil" data-kb="Row Layout 2 colonnes (45/55) · Image (portrait, coins arrondis en arche) | Advanced Heading + Paragraphe + Row 3 colonnes (parcours) + Advanced Button">
+<section class="band" id="lucil" data-kb="Row Layout 2 colonnes (45/55) · Image (photo de Lucil, coins arrondis en arche) | Advanced Heading + Paragraphe + Row 3 colonnes (parcours) + Advanced Button">
   <div class="wrap lucil">
     <div class="portrait">
-      <svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="width:100%;height:100%"><rect width="400" height="500" fill="#ECE8F4"/><g fill="#9497C2" opacity=".7"><ellipse cx="80" cy="120" rx="70" ry="90"/><ellipse cx="330" cy="90" rx="80" ry="100"/></g><g fill="#6B6A9B"><ellipse cx="60" cy="440" rx="120" ry="90"/><ellipse cx="360" cy="460" rx="120" ry="80"/></g></svg>
-      <span>Portrait de Lucil, photo à fournir</span>
+      <img src="images/pratique-fenetre.jpg" alt="Lucil en posture d’étirement latéral devant les fenêtres ouvertes sur la forêt">
     </div>
     <div>
       <p class="kicker">Rencontrer Lucil</p>
