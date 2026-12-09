@@ -93,6 +93,22 @@ nav a:hover{color:var(--terre)}
 .way a{font-weight:600;color:var(--foret);text-underline-offset:4px}
 .cond{font-size:13px;color:var(--muted);margin-top:8px}
 
+/* Tarifs */
+.prices{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:24px 20px;display:flex;flex-direction:column}
+.price.start{background:var(--sauge);border-color:transparent}
+.price h3{font-size:17px;margin:0 0 4px}
+.price .qty{color:var(--muted);font-size:15px;margin:0}
+.price .amt{font-family:Italiana,Georgia,serif;font-size:52px;line-height:1;margin:18px 0 6px;white-space:nowrap}
+.price .per{font-size:14px;color:var(--terre);font-weight:600;margin:0 0 14px;white-space:nowrap}
+.price .how{font-size:13px;color:var(--muted);margin:auto 0 0;border-top:1px solid var(--line);padding-top:12px}
+.buy{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;margin-top:28px;padding:22px 24px;background:var(--sauge);border-radius:4px}
+.buy p{margin:0}
+.buy b{color:var(--foret)}
+@media(max-width:1100px){.prices{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.prices{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.price{padding:18px 14px}.price .amt{font-size:42px}.price .per{white-space:normal}}
+@media(max-width:359px){.prices{grid-template-columns:1fr}}
+
 /* Lucil */
 .lucil{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,80px);align-items:center}
 .portrait{aspect-ratio:4/5;border-radius:240px 240px 4px 4px;background:var(--sauge);display:grid;place-items:end center;overflow:hidden;position:relative}
@@ -185,7 +201,7 @@ footer .logo{color:#FBF6EF}
     <a class="logo" href="#">Lacabane<span>.</span>Yoga</a>
     <nav aria-label="Menu principal">
       <a href="#lieu">Le studio &amp; Lucil</a>
-      <a href="#pratiques">Cours &amp; tarifs</a>
+      <a href="#tarifs">Cours &amp; tarifs</a>
       <a href="#retraites">Retraites &amp; ateliers</a>
       <a href="#venir">Contact &amp; accès</a>
     </nav>
@@ -241,8 +257,8 @@ footer .logo{color:#FBF6EF}
         <img src="images/seance-dessin.jpg" alt="Dessin au crayon d’un cours en petit groupe au studio">
         <h3>Les cours</h3>
         <p>Explorer le yoga en petit groupe : souffle, flow, musique et mouvement intuitif.</p>
-        <a href="#">Voir les pratiques</a>
-        <p class="cond">Cours à l’unité : 20 €, paiement en ligne.</p>
+        <a href="#tarifs">Voir les pratiques et tarifs</a>
+        <p class="cond">À partir de 15,50 € le cours avec un forfait.</p>
       </article>
       <article class="way">
         <svg viewBox="0 0 300 120" aria-hidden="true"><g fill="none" stroke="#9A5064" stroke-width="6" stroke-linecap="round"><path d="M60 90c30-60 60-60 90 0s60 60 90 0"/></g><circle cx="150" cy="40" r="10" fill="#3E4778"/><circle cx="60" cy="90" r="8" fill="#3E4778"/><circle cx="240" cy="90" r="8" fill="#3E4778"/></svg>
@@ -258,6 +274,57 @@ footer .logo{color:#FBF6EF}
         <a href="#retraites">Découvrir les retraites</a>
         <p class="cond">Prochaine édition à annoncer.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3b. TARIFS -->
+<section class="band" id="tarifs" data-kb="Row Layout 5 colonnes (3 sur tablette, 2 puis 1 sur mobile) · une Section par tarif : Advanced Heading (nom) + Paragraphe + Advanced Heading (prix) + Paragraphe · puis Row 2 colonnes fond lavande : Paragraphe | Advanced Button (mailto)">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>Tarifs</h2>
+      <p>Commencez par un cours ou par le forfait découverte, puis choisissez le forfait qui suit votre rythme.</p>
+    </div>
+    <div class="prices">
+      <article class="price start">
+        <h3>Cours à l’unité</h3>
+        <p class="qty">1 cours</p>
+        <p class="amt">20 €</p>
+        <p class="per">&nbsp;</p>
+        <p class="how">En ligne, sur Momoyoga</p>
+      </article>
+      <article class="price start">
+        <h3>Forfait découverte</h3>
+        <p class="qty">3 cours</p>
+        <p class="amt">40 €</p>
+        <p class="per">soit 13,33 € le cours</p>
+        <p class="how">Auprès de Lucil, par e-mail</p>
+      </article>
+      <article class="price">
+        <h3>Forfait 5 cours</h3>
+        <p class="qty">valable 1 mois</p>
+        <p class="amt">90 €</p>
+        <p class="per">soit 18 € le cours</p>
+        <p class="how">Auprès de Lucil, par e-mail</p>
+      </article>
+      <article class="price">
+        <h3>Forfait 10 cours</h3>
+        <p class="qty">valable 3 mois</p>
+        <p class="amt">165 €</p>
+        <p class="per">soit 16,50 € le cours</p>
+        <p class="how">Auprès de Lucil, par e-mail</p>
+      </article>
+      <article class="price">
+        <h3>Forfait 20 cours</h3>
+        <p class="qty">valable 6 mois</p>
+        <p class="amt">310 €</p>
+        <p class="per">soit 15,50 € le cours</p>
+        <p class="how">Auprès de Lucil, par e-mail</p>
+      </article>
+    </div>
+    <div class="buy">
+      <p>Les forfaits sont en vente directe auprès de Lucil : écrivez à <b>lacabane.yoga@gmail.com</b>.</p>
+      <a class="btn btn-p" href="mailto:lacabane.yoga@gmail.com?subject=Forfait%20Lacabane.Yoga">Commander un forfait</a>
     </div>
   </div>
 </section>
@@ -339,7 +406,7 @@ footer .logo{color:#FBF6EF}
       <details open><summary>Quel cours choisir pour une première séance ?</summary><p><span class="tbc">Réponse à rédiger avec l’enseignante.</span></p></details>
       <details><summary>Dois-je apporter mon tapis ?</summary><p>Non, des tapis sont disponibles sur place. Vous pouvez aussi venir avec le vôtre.</p></details>
       <details><summary>Où se garer ?</summary><p>Le parking est gratuit. Dos au parking et au club house, le studio se trouve sur la droite, le long du terrain de tennis.</p></details>
-      <details><summary>Comment réserver et annuler ?</summary><p>La réservation se fait en ligne sur Momoyoga. <span class="tbc">Règles d’annulation à reprendre une fois validées.</span></p></details>
+      <details><summary>Comment réserver et annuler ?</summary><p>Le cours à l’unité (20 €) se réserve et se paie en ligne sur Momoyoga. Les forfaits (découverte, 5, 10 ou 20 cours) s’achètent directement auprès de Lucil, en écrivant à lacabane.yoga@gmail.com. <span class="tbc">Règles d’annulation à reprendre une fois validées.</span></p></details>
       <details><summary>Proposez-vous des cours privés ?</summary><p><span class="tbc">Modalités actuelles à confirmer.</span></p></details>
     </div>
   </div>
@@ -365,7 +432,7 @@ footer .logo{color:#FBF6EF}
       <p style="margin-top:12px">Studio de yoga au cœur de la nature à Uccle, et retraites au bord de la mer.</p>
     </div>
     <div><h4>Le studio</h4><ul><li>60 rue du Roseau</li><li>1180 Uccle, Bruxelles</li><li style="white-space:nowrap">+32 471 88 61 28</li><li>lacabane.yoga@gmail.com</li></ul></div>
-    <div><h4>Pages</h4><ul><li><a href="#lieu">Le studio &amp; Lucil</a></li><li><a href="#pratiques">Cours &amp; tarifs</a></li><li><a href="#retraites">Retraites &amp; ateliers</a></li><li><a href="#venir">Contact &amp; accès</a></li></ul></div>
+    <div><h4>Pages</h4><ul><li><a href="#lieu">Le studio &amp; Lucil</a></li><li><a href="#tarifs">Cours &amp; tarifs</a></li><li><a href="#retraites">Retraites &amp; ateliers</a></li><li><a href="#venir">Contact &amp; accès</a></li></ul></div>
     <div><h4>Suivre</h4><ul><li><a href="https://www.instagram.com/lacabane.yoga/">Instagram @lacabane.yoga</a></li><li><a href="https://www.facebook.com/people/LacabaneYoga/61565094081539/">Facebook</a></li><li><a href="https://www.momoyoga.com/lacabaneyoga/page">Planning Momoyoga</a></li></ul></div>
   </div>
   <div class="wrap legal"><span>© 2026 Lacabane.Yoga</span><span>Mentions légales · Confidentialité · Conditions de réservation (textes à valider)</span></div>

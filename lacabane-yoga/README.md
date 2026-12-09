@@ -9,3 +9,17 @@ le Row Layout et les blocs Kadence à utiliser.
 Charte : voir `PALETTE.md` (palette « arc-en-ciel et lune »).
 Polices : Italiana en capitales (titres H1/H2), Manrope (texte).
 Les illustrations sont provisoires et seront remplacées par les vraies photos.
+
+## Contenus validés
+
+### Tarifs (communiqués le 9 décembre 2026)
+
+| Formule | Contenu | Prix | Prix par cours | Achat |
+| --- | --- | --- | --- | --- |
+| Cours à l'unité | 1 cours | 20 € | 20 € | En ligne (Momoyoga) |
+| Forfait découverte | 3 cours | 40 € | 13,33 € | Auprès de Lucil, lacabane.yoga@gmail.com |
+| Forfait 5 cours | valable 1 mois | 90 € | 18 € | Auprès de Lucil, lacabane.yoga@gmail.com |
+| Forfait 10 cours | valable 3 mois | 165 € | 16,50 € | Auprès de Lucil, lacabane.yoga@gmail.com |
+| Forfait 20 cours | valable 6 mois | 310 € | 15,50 € | Auprès de Lucil, lacabane.yoga@gmail.com |
+
+À confirmer : durée de validité du forfait découverte ; maintien du cours d'essai gratuit mentionné dans le brief.
