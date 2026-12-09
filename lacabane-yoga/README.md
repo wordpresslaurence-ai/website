@@ -29,3 +29,9 @@ Les illustrations sont provisoires et seront remplacées par les vraies photos.
 > La cabane yoga, c'est un studio au cœur de la nature où le yoga devient un moment suspendu dédié à l'amour, au partage et à la communion avec l'instant présent.
 
 Utilisé : section « Le lieu » (chapô) et pied de page.
+
+### Texte d'invitation (communiqué le 9 décembre 2026)
+
+> Chaque lundi, chaque mercredi, la porte s'ouvre sur un espace hors du temps. Un souffle, un mouvement, une exploration douce et créative à la rencontre de ton soi sacré. Viens déposer le monde, viens te retrouver.
+
+Utilisé : appel final avant le pied de page (titre « Viens déposer le monde, viens te retrouver. »). Texte au tutoiement : à harmoniser avec le reste du site (vouvoiement).

@@ -161,7 +161,9 @@ details p{color:var(--muted);padding-bottom:12px}
 
 /* CTA + pied */
 .cta{text-align:left;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
-.cta h2{margin:0;max-width:16ch}
+.cta-txt{max-width:640px}
+.cta h2{margin:0 0 .45em;max-width:22ch}
+.cta-txt p{font-size:18px;color:var(--muted);margin:0}
 footer{border-top:6px solid;border-image:linear-gradient(90deg,#A497BE,#8A9AC0,#8FBDBE,#D8BE96,#E5AE96,#D9A0A3) 1;background:#23263A;color:#D8DCD2;padding:56px max(5vw,16px) 28px;font-size:15px}
 .ft{display:grid;grid-template-columns:1.3fr repeat(3,minmax(0,1fr));gap:32px}
 footer h4{font:600 15px Manrope,sans-serif;color:#fff;margin:0 0 10px}
@@ -415,9 +417,12 @@ footer .logo{color:#FBF6EF}
 </section>
 
 <!-- CTA final -->
-<section class="band" data-kb="Row Layout 2 colonnes · Advanced Heading | Advanced Button ×2 (alignés à droite)">
+<section class="band" data-kb="Row Layout 2 colonnes · Advanced Heading + Paragraphe | Advanced Button ×2 (alignés à droite)">
   <div class="wrap cta">
-    <h2>Votre première séance commence par une respiration.</h2>
+    <div class="cta-txt">
+      <h2>Viens déposer le monde, viens te retrouver.</h2>
+      <p>Chaque lundi, chaque mercredi, la porte s’ouvre sur un espace hors du temps. Un souffle, un mouvement, une exploration douce et créative à la rencontre de ton soi sacré.</p>
+    </div>
     <div class="actions" style="margin:0">
       <a class="btn btn-p" href="https://www.momoyoga.com/lacabaneyoga/page">Réserver un cours</a>
       <a class="btn btn-s" href="#venir">Préparer sa venue</a>
