@@ -23,3 +23,9 @@ Les illustrations sont provisoires et seront remplacées par les vraies photos.
 | Forfait 20 cours | valable 6 mois | 310 € | 15,50 € | Auprès de Lucil, lacabane.yoga@gmail.com |
 
 À confirmer : durée de validité du forfait découverte ; maintien du cours d'essai gratuit mentionné dans le brief.
+
+### Texte de présentation (communiqué le 9 décembre 2026)
+
+> La cabane yoga, c'est un studio au cœur de la nature où le yoga devient un moment suspendu dédié à l'amour, au partage et à la communion avec l'instant présent.
+
+Utilisé : section « Le lieu » (chapô) et pied de page.
