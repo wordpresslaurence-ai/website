@@ -48,7 +48,7 @@ Utilisé : appel final avant le pied de page (titre « Viens déposer le monde, 
 
 ### Cours de la semaine (communiqués le 9 décembre 2026)
 
-- **Lundi — Popcorn Yoga** (flow, vinyasa revisité, avec Lucil). Horaire à confirmer.
+- **Lundi — Popcorn Yoga** (flow, vinyasa revisité, avec Lucil), 19 h – 20 h.
   Accroche : « Un interlude où l'amour devient espace et mouvement. »
 - **Mercredi — Flow créatif**, 9 h – 10 h : « Un espace pour écrire, bouger, créer et laisser le flow faire le reste. »
 
