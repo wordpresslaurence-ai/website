@@ -1,0 +1,114 @@
+/* =========================================================
+   Lacabane.Yoga — CSS complémentaire Kadence
+   À coller dans : Apparence > Personnaliser > CSS additionnel
+   S'appuie sur la palette globale Kadence (--global-palette1 à 9)
+   et sur les classes « lcb-… » posées sur les blocs.
+   ========================================================= */
+
+/* Titres H1/H2 en Italiana capitales (la police se règle dans Personnaliser > Typographie) */
+.entry-content h1,
+.entry-content h2 { text-transform: uppercase; letter-spacing: .005em; line-height: 1.06; text-wrap: balance; }
+.entry-content h1 { font-size: clamp(40px, 5.2vw, 66px); }
+.entry-content h2 { font-size: clamp(30px, 3.4vw, 46px); }
+.entry-content h3 { font-size: 21px; line-height: 1.25; }
+
+/* Bandes : espacement vertical commun */
+.lcb-band > .kt-row-column-wrap { padding-top: clamp(48px, 7vw, 104px) !important; padding-bottom: clamp(48px, 7vw, 104px) !important; }
+.lcb-tight-top > .kt-row-column-wrap { padding-top: 0 !important; }
+.lcb-tight-bottom > .kt-row-column-wrap { padding-bottom: 24px !important; }
+.lcb-middle > .kt-row-column-wrap { align-items: center; }
+.lcb-bg-lavande { background: var(--global-palette7) !important; }
+.lcb-right > .kt-inside-inner-col { display: flex; justify-content: flex-end; align-items: center; height: 100%; }
+
+/* Textes récurrents */
+.lcb-kicker { color: var(--global-palette2); font-weight: 600; margin-bottom: .6em; }
+.lcb-lead { font-size: 18px; }
+.lcb-lede { font-size: 19px; line-height: 1.5; color: var(--global-palette3); }
+.lcb-muted { color: var(--global-palette5); }
+.lcb-small { font-size: 13px; color: var(--global-palette5); }
+.lcb-link a { font-weight: 600; color: var(--global-palette1); text-underline-offset: 4px; }
+
+/* Boutons : arrondis, contour pour le style « Contour » */
+.entry-content .wp-block-button__link { border-radius: 999px; padding: 13px 24px; font-weight: 600; }
+.entry-content .is-style-outline .wp-block-button__link { background: transparent; color: var(--global-palette1); border: 1.5px solid currentColor; }
+.entry-content .is-style-outline .wp-block-button__link:hover { background: var(--global-palette7); }
+
+/* 1. Accueil : grande image + voile arc-en-ciel + carte claire en bas à gauche */
+.lcb-hero { position: relative; isolation: isolate; background-size: cover; }
+.lcb-hero::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: linear-gradient(115deg, #A497BE 0%, #8A9AC0 22%, #8FBDBE 42%, #D8BE96 60%, #E5AE96 78%, #D9A0A3 100%);
+  mix-blend-mode: multiply; opacity: .38; }
+.lcb-hero > .kt-row-column-wrap { position: relative; z-index: 1; min-height: min(86vh, 780px); align-items: end; }
+.lcb-card > .kt-inside-inner-col { background: var(--global-palette8); padding: clamp(28px, 3.6vw, 48px); border-radius: 4px; max-width: 600px; }
+.lcb-facts { color: var(--global-palette5); font-size: 15px; margin-top: 20px; }
+
+/* Images */
+.lcb-photo img { width: 100%; aspect-ratio: 5 / 4; object-fit: cover; border-radius: 4px; }
+.lcb-thumb img, .lcb-picto { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 62%; border-radius: 3px; }
+.lcb-wide img { width: 100%; aspect-ratio: 5 / 2; object-fit: cover; border-radius: 3px; }
+.lcb-arch img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 40% 40%; border-radius: 240px 240px 4px 4px; }
+
+/* 3. Cartes blanches (trois façons) */
+.lcb-white > .kt-inside-inner-col { background: var(--global-palette9); border-radius: 4px; padding: 28px; height: 100%; }
+
+/* 4. Cours de la semaine */
+.lcb-day > .kt-inside-inner-col { background: var(--global-palette9); border: 1px solid var(--global-palette6); border-radius: 4px; padding: clamp(24px, 3vw, 40px); height: 100%; }
+.lcb-when { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; border-bottom: 1px solid var(--global-palette6); padding-bottom: 14px; margin-bottom: 18px; }
+.lcb-when p { margin: 0; }
+.lcb-dname { font-family: Italiana, Georgia, serif; font-size: clamp(38px, 4vw, 52px); line-height: 1; text-transform: uppercase; color: var(--global-palette3); }
+.lcb-hour { font-weight: 700; color: var(--global-palette2); white-space: nowrap; }
+.lcb-tag { font-style: italic; color: var(--global-palette1); }
+
+/* 5. Tarifs : 5 colonnes, 3 sur tablette, 2 sur mobile */
+.lcb-prices > .kt-row-column-wrap { display: grid !important; grid-template-columns: repeat(5, minmax(0, 1fr)) !important; gap: 16px !important; }
+@media (max-width: 1100px) { .lcb-prices > .kt-row-column-wrap { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; } }
+@media (max-width: 700px) { .lcb-prices > .kt-row-column-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 10px !important; } }
+.lcb-price > .kt-inside-inner-col { background: var(--global-palette9); border: 1px solid var(--global-palette6); border-radius: 4px; padding: 24px 20px; height: 100%; display: flex; flex-direction: column; }
+.lcb-price.lcb-start > .kt-inside-inner-col { background: var(--global-palette7); border-color: transparent; }
+.lcb-price h3 { font-size: 17px; margin: 0 0 4px; }
+.lcb-qty { color: var(--global-palette5); font-size: 15px; margin: 0; }
+.lcb-amt { font-family: Italiana, Georgia, serif; font-size: clamp(42px, 4vw, 52px); line-height: 1; margin: 18px 0 6px; white-space: nowrap; color: var(--global-palette3); }
+.lcb-per { font-size: 14px; color: var(--global-palette2); font-weight: 600; margin: 0 0 14px; }
+.lcb-how { font-size: 13px; color: var(--global-palette5); margin: auto 0 0; border-top: 1px solid var(--global-palette6); padding-top: 12px; }
+.lcb-buy > .kt-row-column-wrap { background: var(--global-palette7); border-radius: 4px; padding: 22px 24px !important; align-items: center; }
+
+/* 6. Lucil */
+.lcb-quote { font-size: 19px; line-height: 1.5; border-left: 2px solid var(--global-palette2); padding-left: 18px; }
+.lcb-path { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.lcb-path li { border-top: 1.5px solid var(--global-palette2); padding-top: 10px; font-size: 15px; }
+.lcb-chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.lcb-chips li { background: var(--global-palette7); border-radius: 99px; padding: 6px 14px; font-size: 14px; margin: 0; }
+@media (max-width: 600px) { .lcb-path { grid-template-columns: 1fr; } }
+
+/* 7. Retraite : section sombre, photo pleine hauteur */
+.lcb-dark { background: var(--global-palette1) !important; color: #DCDDEB; }
+.lcb-dark h2 { color: #F4F1F8; }
+.lcb-dark .lcb-kicker { color: #F2C2C0; }
+.lcb-flush > .kt-row-column-wrap { padding: 0 !important; max-width: none !important; gap: 0 !important; }
+.lcb-fill-col > .kt-inside-inner-col, .lcb-fill, .lcb-fill img { height: 100%; margin: 0; }
+.lcb-fill img { width: 100%; min-height: 360px; object-fit: cover; object-position: 60% 50%; }
+.lcb-ret-txt > .kt-inside-inner-col { padding: clamp(40px, 6vw, 88px) max(5vw, 16px); }
+.lcb-dark .wp-block-button__link { background: #FBF6EF; color: var(--global-palette1); }
+.lcb-past { border-top: 1px solid #5A6396; padding-top: 16px; font-size: 14px; color: #C3C7DF; margin-top: 28px; }
+.lcb-todo { border: 2px dashed #F2C2C0; padding: 14px 16px; border-radius: 4px; font-size: 14px; }
+
+/* 8. Infos pratiques */
+.lcb-info h3 { font: 700 15px/1.3 Manrope, sans-serif; color: var(--global-palette1); text-transform: none; margin: 0 0 4px; }
+.lcb-info p { font-size: 15px; color: var(--global-palette5); }
+.lcb-info a { text-decoration: none; }
+
+/* 9. FAQ (bloc Détails) */
+.lcb-faq .wp-block-details { border-bottom: 1px solid var(--global-palette6); padding: 0; }
+.lcb-faq .wp-block-details:first-child { border-top: 1px solid var(--global-palette6); }
+.lcb-faq summary { cursor: pointer; padding: 20px 0; font-weight: 600; font-size: 17px; }
+.lcb-faq details p { color: var(--global-palette5); padding-bottom: 12px; }
+
+/* Pied de page : filet arc-en-ciel */
+.site-footer { border-top: 6px solid; border-image: linear-gradient(90deg, #A497BE, #8A9AC0, #8FBDBE, #D8BE96, #E5AE96, #D9A0A3) 1; }
+
+/* Mobile : la carte de l'accueil passe sous l'image */
+@media (max-width: 600px) {
+  .lcb-hero > .kt-row-column-wrap { min-height: 0; padding-top: 260px !important; padding-bottom: 0 !important; padding-left: 0 !important; padding-right: 0 !important; }
+  .lcb-card > .kt-inside-inner-col { border-radius: 0; max-width: none; }
+  .lcb-right > .kt-inside-inner-col { justify-content: flex-start; }
+}
